@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/components/dashboardstats.tsx","./src/components/resultstable.tsx","./src/components/uploadzone.tsx","./src/utils/export.ts","./src/utils/parser.ts","./src/utils/rules.ts"],"version":"5.6.3"}
